@@ -18,13 +18,21 @@ test_cases:
     7582A10086210043436
     7582A21353700000000
 - expected_values:
-    IS_TT_1: 21
-    IS_TT_2: 22
-    IS_TT_3: 21
+    IS_TT_1: 20
+    IS_TT_2: 23
+    IS_TT_3: 20
     IS_TT_4: 23
   response: |-
-    7582A10086210043D3E
-    7582A213D3F00000000
+    7582A10086210043C3F
+    7582A213C3F00000000
+- expected_values:
+    IS_TT_1: 20
+    IS_TT_2: 23
+    IS_TT_3: 20
+    IS_TT_4: 24
+  response: |-
+    7582A10086210043C3F
+    7582A213C4000000000
 - expected_values:
     IS_TT_1: 21
     IS_TT_2: 22
