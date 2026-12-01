@@ -1,0 +1,9 @@
+command_id: 7E0.7E8.21D3
+test_cases:
+- expected_values:
+    IS_CRUISE_CTRL_ON: 0
+    IS_CRUISE_CTRL_SPD: 0
+  response: |-
+    7E8101461D380000010
+    7E82100000000000100
+    7E82200880000000000

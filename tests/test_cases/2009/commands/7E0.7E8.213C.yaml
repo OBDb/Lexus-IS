@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.213C
+test_cases:
+- expected_values:
+    IS_INJ_VOL_CYL_1: 2.047
+  response: 7E804613C1252
