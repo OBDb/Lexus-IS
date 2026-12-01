@@ -1,0 +1,9 @@
+command_id: 7E1.7E9.21D9
+test_cases:
+- expected_values:
+    IS_ATF_T_V_14_7E1: -18
+    IS_ATF_T_V_21_7E1: -40
+    IS_ATF_T_V_9: 32.5
+  response: |-
+    7E9100861D916004000
+    7E92148800000000000

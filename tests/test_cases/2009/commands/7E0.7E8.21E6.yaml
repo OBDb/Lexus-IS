@@ -1,0 +1,7 @@
+command_id: 7E0.7E8.21E6
+test_cases:
+- expected_values:
+    IS_AC_COMP: 0
+    IS_FUEL_CUT: 0
+    IS_IDLE_CTRL: 1
+  response: 7E80661E650800000

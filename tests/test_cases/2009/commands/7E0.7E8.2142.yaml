@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2142
+test_cases:
+- expected_values:
+    IS_BAT_CURRENT: -71.50568
+  response: 7E804614236C7

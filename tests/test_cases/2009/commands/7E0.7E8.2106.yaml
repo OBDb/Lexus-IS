@@ -1,0 +1,6 @@
+command_id: 7E0.7E8.2106
+test_cases:
+- expected_values:
+    IS_MIL: 0
+    IS_NUMBER_OF_EMISSION_DTC: 118
+  response: '7E803610676'
