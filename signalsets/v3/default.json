@@ -655,6 +655,17 @@
   "signals": [
     {"id": "IS_MASTER_CYL_TEMP", "path": "Brakes", "fmt": { "len": 8, "max": 100, "min": -20, "add": -80, "unit": "celsius" }, "name": "Master cylinder sensor temperature"}
   ]},
+{ "hdr": "7B0", "rax": "7B8", "fcm1": true, "dbg": true, "cmd": {"22": "1045"}, "freq": 5,
+  "signals": [
+    {"id": "IS_EPB", "path": "Brakes", "name": "Parking brake actuator status", "fmt": {"len": 8, "map": {
+          "0": { "description": "Applied", "value": "APPLIED" }
+        }}
+    }
+  ]},
+{ "hdr": "7B0", "rax": "7B8", "fcm1": true, "dbg": true, "cmd": {"22": "104C"}, "freq": 1,
+  "signals": [
+    {"id": "IS_BRAKE_STROKE", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "millimeters" }, "name": "Brake pedal stroke"}
+  ]},
 { "hdr": "7B1", "rax": "7B9", "dbg": true, "cmd": {"22": "0103"}, "freq": 30,
   "signals": [
     {"id": "IS_TOT_DIST", "path": "Trips", "fmt": { "len": 32, "max": 150, "unit": "scalar" }, "name": "Total distance"}
@@ -786,6 +797,19 @@
   "signals": [
     {"id": "IS_ADJUSTED_AMBIENT_T", "path": "Climate", "fmt": { "len": 8, "max": 50.8, "min": -30.8, "mul": 81.6, "div": 255, "add": -30.8, "unit": "celsius" }, "name": "Adjusted ambient temperature"}
   ]},
+{ "hdr": "7C4", "rax": "7CC", "dbg": true, "cmd": {"21": "41"}, "freq": 1,
+  "signals": [
+    {"id": "IS_AIR_MIX_SERVO_TARG_D", "path": "Engine",  "fmt": {          "len": 8, "max": 255, "unit": "scalar" }, "name": "Air mix servo target pulse, driver"},
+    {"id": "IS_AIR_MIX_SERVO_ACT_D",  "path": "Climate", "fmt": {"bix": 8, "len": 8, "max": 255, "unit": "scalar" }, "name": "Air mix servo, actual pulse, driver"}
+  ]},
+{ "hdr": "7C4", "rax": "7CC", "dbg": true, "cmd": {"21": "49"}, "freq": 0.25,
+  "signals": [
+    {"id": "IS_COMP_SPD", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "rpm" }, "name": "Compressor speed"}
+  ]},
+{ "hdr": "7C4", "rax": "7CC", "dbg": true, "cmd": {"21": "4A"}, "freq": 0.25,
+  "signals": [
+    {"id": "IS_COMP_TGT_SPD", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "rpm" }, "name": "Compressor, target speed"}
+  ]},
 { "hdr": "7C4", "rax": "7CC", "cmd": {"21": "4B"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018, 2019, 2020, 2021], "from": 2026 },
   "signals": [
     {"id": "IS_EVAP_FIN_THERMISTOR", "path": "Climate", "fmt": { "len": 8, "max": 59.55, "min": -29.7, "mul": 89.25, "div": 255, "add": -29.7, "unit": "celsius" }, "name": "Evaporator fin thermistor"}
@@ -793,6 +817,34 @@
 { "hdr": "7C4", "rax": "7CC", "cmd": {"21": "53"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2018, 2019, 2020, 2021], "from": 2026 },
   "signals": [
     {"id": "IS_REGULATOR_P", "path": "Engine", "fmt": { "len": 8, "max": 3294, "min": -456.68, "mul": 375105, "div": 25500, "add": -456.68, "unit": "kilopascal" }, "name": "Regulator pressure"}
+  ]},
+{ "hdr": "7C4", "rax": "7CC", "dbg": true, "cmd": {"21": "AF"}, "freq": 5,
+  "signals": [
+    {"id": "IS_GLASS_T", "path": "Engine", "fmt": { "len": 16, "max": 621, "min": -557, "mul": 9, "div": 500, "add": -557.8, "unit": "fahrenheit" }, "name": "Glass temperature"}
+  ]},
+{ "hdr": "7C4", "rax": "7CC", "dbg": true, "cmd": {"21": "B1"}, "freq": 1,
+  "signals": [
+    {"id": "IS_GLASS_HUMIDITY", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 20, "div": 13107, "unit": "percent" }, "name": "Glass humidity"}
+  ]},
+{ "hdr": "7C4", "rax": "7CC", "fcm1": true, "dbg": true, "cmd": {"22": "1001"}, "freq": 10,
+  "signals": [
+    {"id": "IS_CABIN_T_V2", "path": "Climate", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "celsius" }, "name": "Cabin temperature"}
+  ]},
+{ "hdr": "7C4", "rax": "7CC", "fcm1": true, "dbg": true, "cmd": {"22": "1002"}, "freq": 10,
+  "signals": [
+    {"id": "IS_AAT_7C4_V2", "path": "Climate", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "celsius" }, "name": "Ambient temperature, climate"}
+  ]},
+{ "hdr": "7C4", "rax": "7CC", "fcm1": true, "dbg": true, "cmd": {"22": "1036"}, "freq": 10,
+  "signals": [
+    {"id": "IS_HVAC_SET_RAW", "path": "Climate", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Climate set point code"}
+  ]},
+{ "hdr": "7C4", "rax": "7CC", "fcm1": true, "dbg": true, "cmd": {"22": "1086"}, "freq": 10,
+  "signals": [
+    {"id": "IS_HEATER_RAW", "path": "Climate", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Electric heater power count"}
+  ]},
+{ "hdr": "7C4", "rax": "7CC", "fcm1": true, "dbg": true, "cmd": {"22": "2801"}, "freq": 10,
+  "signals": [
+    {"id": "IS_BLOWER", "path": "Climate", "fmt": { "len": 8, "max": 7, "unit": "scalar" }, "name": "Blower level"}
   ]},
 { "hdr": "7D0", "rax": "7D8", "cmd": {"21": "62"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2018, 2019, 2020], "from": 2026 },
   "signals": [
@@ -873,6 +925,34 @@
     {"id": "IS_CATALYST_MONITOR_INCMPL",   "path": "DTCs", "fmt": {"bix": 31, "len": 1,  "max": 1,     "unit": "offon"      }, "name": "Catalyst monitor, incomplete"},
     {"id": "IS_MILON_RUN_DISTANCE",        "path": "DTCs", "fmt": {"bix": 48, "len": 16, "max": 65535, "unit": "kilometers" }, "name": "MIL ON run distance"},
     {"id": "IS_RUNNING_TIME_FROM_MIL_ON",  "path": "DTCs", "fmt": {"bix": 64, "len": 16, "max": 65535, "unit": "minutes"    }, "name": "Running time from MIL ON"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "07"}, "freq": 1,
+  "signals": [
+    {"id": "IS_LTFT1_21", "path": "Engine", "fmt": { "len": 8, "max": 99.15, "min": -100, "mul": 0.7809803922, "add": -100, "unit": "percent" }, "name": "Long-term fuel trim, bank 1"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "0D"}, "freq": 1,
+  "signals": [
+    {"id": "IS_VSS_21", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "0E"}, "freq": 1,
+  "signals": [
+    {"id": "IS_SPARKADV_21", "path": "Engine", "fmt": { "len": 8, "max": 63.5, "min": -64, "div": 2, "add": -64, "unit": "degrees" }, "name": "Ignition advance"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "0F"}, "freq": 1,
+  "signals": [
+    {"id": "IS_IAT_21", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Intake air temperature"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "10"}, "freq": 1,
+  "signals": [
+    {"id": "IS_MAF_21", "path": "Engine", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "gramsPerSecond" }, "name": "Mass air flow"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "11"}, "freq": 1,
+  "signals": [
+    {"id": "IS_THROTTLE_21", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Throttle position"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "14"}, "freq": 1,
+  "signals": [
+    {"id": "IS_O2S11_V", "path": "Engine", "fmt": { "len": 8, "max": 1.27, "mul": 0.0049960784, "unit": "volts" }, "name": "Oxygen sensor voltage, bank 1 sensor 1"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "21"}, "freq": 1, "filter": { "to": 2020 }, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2015], "from": 2018 },
   "signals": [
@@ -1014,6 +1094,23 @@
   "signals": [
     {"id": "IS_EGR_STEP_POSITION", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Exhaust gas recirculation step position"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "49"}, "freq": 3600,
+  "signals": [
+    {"id": "IS_REQ_ENG_TQ",           "path": "Engine",   "fmt": {           "len": 16, "max": 16383,                                     "div": 4,                 "unit": "scalar"       }, "name": "Requested engine torque"},
+    {"id": "IS_HIGH_V_TGT_RPM",       "path": "Movement", "fmt": {"bix": 16, "len": 8,  "max": 6375,                 "mul": 25,                                     "unit": "rpm"          }, "name": "High voltage, target engine speed"},
+    {"id": "IS_ACT_ENG_TQ",           "path": "Engine",   "fmt": {"bix": 24, "len": 16, "max": 32767, "min": -32768,                                 "add": -32768, "unit": "newtonMeters" }, "name": "Actual engine torque"},
+    {"id": "IS_ENG_RUN_TIME_UP_255",  "path": "Engine",   "fmt": {"bix": 40, "len": 8,  "max": 255,                                                                 "unit": "seconds"      }, "name": "Engine run time, up to 255 sec. only"},
+    {"id": "IS_REQ_ENG_RUN_TIME",     "path": "Engine",   "fmt": {"bix": 48, "len": 8,  "max": 25.5,                                      "div": 10,                "unit": "seconds"      }, "name": "Request engine run time"},
+    {"id": "IS_JUDGE_TIME_ENG_IGN",   "path": "Engine",   "fmt": {"bix": 56, "len": 8,  "max": 25.5,                                      "div": 10,                "unit": "seconds"      }, "name": "Judge time engine ignition"},
+    {"id": "IS_JUDGE_TIME_ENG",       "path": "Engine",   "fmt": {"bix": 64, "len": 8,  "max": 25.5,                                      "div": 10,                "unit": "seconds"      }, "name": "Judge time engine output"},
+    {"id": "IS_IDLE_SPD_CTRL_L_S",    "path": "Engine",   "fmt": {"bix": 72, "len": 16, "max": 79.99,                "mul": 0.0012206912,                           "unit": "scalar"       }, "name": "Idle speed control learning value, l/s"},
+    {"id": "IS_ENG_INDEPENDENT_CTRL", "path": "Engine",   "fmt": {"bix": 88, "len": 1,  "max": 1,                                                                   "unit": "offon"        }, "name": "Engine independent control"},
+    {"id": "IS_REQ_WARM_UP",          "path": "Engine",   "fmt": {"bix": 89, "len": 1,  "max": 1,                                                                   "unit": "offon"        }, "name": "Request warm-up"},
+    {"id": "IS_RACING_OPERATION",     "path": "Engine",   "fmt": {"bix": 90, "len": 1,  "max": 1,                                                                   "unit": "offon"        }, "name": "Racing operation"},
+    {"id": "IS_ENG_INDEPENDENT",      "path": "Engine",   "fmt": {"bix": 91, "len": 1,  "max": 1,                                                                   "unit": "offon"        }, "name": "Engine independent"},
+    {"id": "IS_F_C_ENG_STOP_REQ",     "path": "Engine",   "fmt": {"bix": 92, "len": 1,  "max": 1,                                                                   "unit": "offon"        }, "name": "Fuel cut for engine stop request"},
+    {"id": "IS_IDLE_SPD_CTRL",        "path": "Engine",   "fmt": {"bix": 93, "len": 1,  "max": 1,                                                                   "unit": "offon"        }, "name": "Idle speed control learning"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "51"}, "freq": 1, "dbgfilter": { "to": 2013, "years": [2015, 2016, 2017, 2018, 2019, 2020, 2021], "from": 2026 },
   "signals": [
     {"id": "IS_PREV_TRIP_DST", "path": "Trips",  "fmt": {"bix": 40, "len": 16, "max": 655.35,             "div": 100,             "unit": "kilometers" }, "name": "Previous trip distance"},
@@ -1067,11 +1164,23 @@
     {"id": "IS_KNOCK_ADJUST",   "path": "Engine", "fmt": {           "len": 16, "max": 1984, "min": -64, "mul": 2048, "div": 65535, "add": -64, "unit": "degrees" }, "name": "Knock adjust"},
     {"id": "IS_KNOCK_FEEDBACK", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 1984, "min": -64, "mul": 2048, "div": 65535, "add": -64, "unit": "degrees" }, "name": "Knock feedback"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "BD"}, "freq": 1,
+  "signals": [
+    {"id": "IS_TRANS_OUT_RPM", "path": "Engine", "fmt": { "len": 8, "max": 12750, "mul": 50, "unit": "rpm" }, "name": "Transmission output shaft speed"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "BE"}, "freq": 1,
+  "signals": [
+    {"id": "IS_CVT_OIL_P", "path": "Engine", "fmt": { "len": 8, "max": 10200, "mul": 40, "unit": "kilopascal" }, "name": "Continuously variable transmission oil pressure"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "C1"}, "freq": 3600, "dbgfilter": { "to": 2008, "years": [2010, 2011, 2012, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "IS_CYLINDER_NUMBER", "path": "Engine", "fmt": {"bix": 104, "len": 8, "max": 255,                            "unit": "scalar" }, "name": "Cylinder number"},
     {"id": "IS_DESTINATION",     "path": "Engine", "fmt": {"bix": 120, "len": 8, "max": 255,                            "unit": "scalar" }, "name": "Destination"},
     {"id": "IS_MODEL_YEAR",      "path": "Engine", "fmt": {"bix": 128, "len": 8, "max": 2155, "min": 1900, "add": 1900, "unit": "scalar" }, "name": "Model year"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "CD"}, "freq": 0.25,
+  "signals": [
+    {"id": "IS_ICE_ACT_TQ", "path": "Engine", "fmt": { "len": 8, "max": 127, "min": -128, "mul": 1.000051319, "add": -128.006569, "unit": "newtonMeters" }, "name": "ICE, actual torque"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "D3"}, "freq": 0.25, "dbgfilter": { "to": 2008, "from": 2010 },
   "signals": [
@@ -1101,11 +1210,19 @@
     {"id": "IS_OXS1_FS2_TEST_RESULT", "path": "Engine", "fmt": {"bix": 7,  "len": 1, "max": 1, "unit": "offon"  }, "name": "OXS1, A/FS2 test result, incomplete"},
     {"id": "IS_F_TEST_RESULTS_1",     "path": "Engine", "fmt": {"bix": 15, "len": 1, "max": 1, "unit": "scalar" }, "name": "A/F test results 1, incomplete"}
   ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "E4"}, "freq": 1,
+  "signals": [
+    {"id": "IS_INJ_PW", "path": "Engine", "fmt": { "len": 8, "max": 32.6, "mul": 163, "div": 1275, "unit": "milliseconds" }, "name": "Injector pulse width"}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "E6"}, "freq": 1, "dbgfilter": { "to": 2008, "from": 2010 },
   "signals": [
     {"id": "IS_IDLE_CTRL", "path": "Engine", "fmt": {"bix": 1, "len": 1, "max": 1, "unit": "offon" }, "name": "Idle control"},
     {"id": "IS_AC_COMP",   "path": "Engine", "fmt": {"bix": 2, "len": 1, "max": 1, "unit": "offon" }, "name": "Air conditioning compressor"},
     {"id": "IS_FUEL_CUT",  "path": "Fuel",   "fmt": {"bix": 9, "len": 1, "max": 1, "unit": "offon" }, "name": "Fuel cut"}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "E7"}, "freq": 1,
+  "signals": [
+    {"id": "IS_EGR_STEP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Exhaust gas recirculation valve step"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"21": "F3"}, "freq": 1, "dbgfilter": { "to": 2008, "from": 2010 },
   "signals": [
