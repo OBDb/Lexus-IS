@@ -1,0 +1,10 @@
+command_id: 7C4.7CC.2141
+test_cases:
+- expected_values:
+    IS_AIR_MIX_SERVO_ACT_D: 198
+    IS_AIR_MIX_SERVO_TARG_D: 198
+  response: 7CC066141C6C60000
+- expected_values:
+    IS_AIR_MIX_SERVO_ACT_D: 220
+    IS_AIR_MIX_SERVO_TARG_D: 220
+  response: 7CC066141DCDC0000
