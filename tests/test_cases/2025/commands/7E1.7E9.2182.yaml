@@ -1,14 +1,14 @@
 command_id: 7E1.7E9.2182
 test_cases:
 - expected_values:
-    IS_ATF_T_V_10_7E1: 14.375
-  response: '7E90461823660'
+    IS_ATF_T_V_10_7E1: 13.125
+  response: '7E90461823520'
+- expected_values:
+    IS_ATF_T_V_10_7E1: 15
+  response: '7E90461823700'
 - expected_values:
     IS_ATF_T_V_10_7E1: 16.875
   response: 7E904618238E0
-- expected_values:
-    IS_ATF_T_V_10_7E1: 20
-  response: 7E90461823C00
 - expected_values:
     IS_ATF_T_V_10_7E1: 106.25
   response: '7E90461829240'
