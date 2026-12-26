@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.21B2
+test_cases:
+- expected_values:
+    IS_KNOCK_ADJUST: 20.03253
+    IS_KNOCK_FEEDBACK: -2.78032
+  response: 7E80661B20A8107A7
+- expected_values:
+    IS_KNOCK_ADJUST: 21.34505
+    IS_KNOCK_FEEDBACK: -3.21782
+  response: 7E80661B20AAB0799
+- expected_values:
+    IS_KNOCK_ADJUST: 21.34505
+    IS_KNOCK_FEEDBACK: -2.37406
+  response: 7E80661B20AAB07B4

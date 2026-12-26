@@ -1,0 +1,20 @@
+command_id: 7B0.7B8.2103|f=-2020
+test_cases:
+- expected_values:
+    IS_TIRE_FL_SPD: 65.28
+    IS_TIRE_FR_SPD: 65.28
+    IS_TIRE_RL_SPD: 65.28
+    IS_TIRE_RR_SPD: 65.28
+  response: 7B80761033333333300
+- expected_values:
+    IS_TIRE_FL_SPD: 78.08
+    IS_TIRE_FR_SPD: 78.08
+    IS_TIRE_RL_SPD: 76.8
+    IS_TIRE_RR_SPD: 78.08
+  response: 7B80761033D3D3D3C00
+- expected_values:
+    IS_TIRE_FL_SPD: 85.76
+    IS_TIRE_FR_SPD: 85.76
+    IS_TIRE_RL_SPD: 85.76
+    IS_TIRE_RR_SPD: 85.76
+  response: 7B80761034343434300

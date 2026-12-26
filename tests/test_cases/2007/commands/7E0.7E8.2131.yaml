@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2131
+test_cases:
+- expected_values:
+    IS_VALVEMATIC_CURRENT: 0.04883
+  response: '7E80461310005'
+- expected_values:
+    IS_VALVEMATIC_CURRENT: 0.05859
+  response: '7E80461310006'
+- expected_values:
+    IS_VALVEMATIC_CURRENT: 0.06836
+  response: '7E80461310007'

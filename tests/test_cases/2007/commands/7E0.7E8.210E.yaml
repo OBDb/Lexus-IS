@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.210E
+test_cases:
+- expected_values:
+    IS_SPARKADV_21: 16
+  response: 7E803610EA0
+- expected_values:
+    IS_SPARKADV_21: 20
+  response: 7E803610EA8

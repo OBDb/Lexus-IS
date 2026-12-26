@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.210D
+test_cases:
+- expected_values:
+    IS_VSS_21: 69
+  response: 7E803610D45
+- expected_values:
+    IS_VSS_21: 89
+  response: 7E803610D59
+- expected_values:
+    IS_VSS_21: 90
+  response: 7E803610D5A

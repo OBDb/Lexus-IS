@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2121|f=-2020
+test_cases:
+- expected_values:
+    IS_CC_S: 0
+  response: '7E80461210000'
+- expected_values:
+    IS_CC_S: 1
+  response: '7E80461210001'
+- expected_values:
+    IS_CC_S: 2
+  response: '7E80461210002'
