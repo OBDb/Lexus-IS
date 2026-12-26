@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.212E
+test_cases:
+- expected_values:
+    IS_EVAP_PURGE_DUTY_7E0: 0
+  response: 7E803612E00
+- expected_values:
+    IS_EVAP_PURGE_DUTY_7E0: 20.39216
+  response: 7E803612E34
+- expected_values:
+    IS_EVAP_PURGE_DUTY_7E0: 43.13725
+  response: 7E803612E6E

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2110
+test_cases:
+- expected_values:
+    IS_MAF_21: 8.67
+  response: '7E80461100363'
+- expected_values:
+    IS_MAF_21: 24.34
+  response: '7E80461100982'
+- expected_values:
+    IS_MAF_21: 49.42
+  response: 7E8046110134E

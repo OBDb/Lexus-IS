@@ -1,0 +1,20 @@
+command_id: 7B0.7B8.2105
+test_cases:
+- expected_values:
+    IS_DECEL: -0.35647
+    IS_DECEL_2: 0.21388
+  response: |-
+    7B8100961057D81055F
+    7B82100043700000000
+- expected_values:
+    IS_DECEL: -0.35647
+    IS_DECEL_2: 0.35647
+  response: |-
+    7B8100961057D82064D
+    7B82111044000000000
+- expected_values:
+    IS_DECEL: -0.07129
+    IS_DECEL_2: -0.21388
+  response: |-
+    7B8100961057F7E06DF
+    7B821160E2A00000000

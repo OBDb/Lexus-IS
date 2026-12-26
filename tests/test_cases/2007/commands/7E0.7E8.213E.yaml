@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.213E
+test_cases:
+- expected_values:
+    IS_CAT_T_B1S2: 698.8
+  response: 7E804613E1CDC
+- expected_values:
+    IS_CAT_T_B1S2: 719.7
+  response: 7E804613E1DAD
+- expected_values:
+    IS_CAT_T_B1S2: 768.8
+  response: 7E804613E1F98

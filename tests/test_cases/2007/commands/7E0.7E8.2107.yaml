@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2107
+test_cases:
+- expected_values:
+    IS_LTFT1_21: -1.59647
+  response: 7E80361077E
+- expected_values:
+    IS_LTFT1_21: 3.08941
+  response: '7E803610784'
