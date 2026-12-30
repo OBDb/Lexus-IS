@@ -1,30 +1,14 @@
 command_id: 7E0.019D
 test_cases:
 - expected_values:
-    FUEL_RATE_ALT: 0.28
-    VFUEL_RATE: 0.28
-  response: 7E806419D000E000E
+    FUEL_RATE_ALT: 0
+    VFUEL_RATE: 0
+  response: 7E806419D00000000
 - expected_values:
-    FUEL_RATE_ALT: 0.3
-    VFUEL_RATE: 0.3
-  response: 7E806419D000F000F
+    FUEL_RATE_ALT: 4.28
+    VFUEL_RATE: 4.28
+  response: 7E806419D00D600D6
 - expected_values:
-    FUEL_RATE_ALT: 0.32
-    VFUEL_RATE: 0.32
-  response: 7E806419D00100010
-- expected_values:
-    FUEL_RATE_ALT: 0.36
-    VFUEL_RATE: 0.36
-  response: 7E806419D00120012
-- expected_values:
-    FUEL_RATE_ALT: 0.38
-    VFUEL_RATE: 0.38
-  response: 7E806419D00130013
-- expected_values:
-    FUEL_RATE_ALT: 0.64
-    VFUEL_RATE: 0.64
-  response: 7E806419D00200020
-- expected_values:
-    FUEL_RATE_ALT: 1.32
-    VFUEL_RATE: 1.32
-  response: 7E806419D00420042
+    FUEL_RATE_ALT: 22.04
+    VFUEL_RATE: 22.04
+  response: 7E806419D044E044E
